@@ -14,6 +14,6 @@ Useful if you have a folder structure with toplevel author folders.
 
 | Before | After |
 |--------|-------|
-| <a href="resources/fakecovers_vanilla.jpg"><img src="resources/fakecovers_vanilla.png" width="300px"></a> | <a href="resources/fakecovers_patches.jpg"><img src="resources/fakecovers_patches.jpg" width="300px"></a> |
+| <a href="resources/fakecovers_vanilla.jpg"><img src="resources/fakecovers_vanilla.png" width="300px"></a> | <a href="resources/fakecovers_patched.jpg"><img src="resources/fakecovers_patched.jpg" width="300px"></a> |
 
 </details>
