@@ -1,6 +1,6 @@
 --[[
     This user patch is for use with the Project: Title plugin.
-    It requires v3.5.
+    It requires v3.7 or higher.
 
     This patch disables fake covers from stack-view of folders with less than
     4 book covers. Only the covers which are available in this folder are shown.
